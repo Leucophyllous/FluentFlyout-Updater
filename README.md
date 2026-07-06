@@ -70,7 +70,3 @@ powershell -ExecutionPolicy Bypass -File Build.ps1
 
 - 証明書のインストールには管理者権限が必要です（自動で昇格ダイアログを表示します）
 - このツールは FluentFlyout の公式配布物を変更せずにインストールします
-
-## License
-
-MIT
